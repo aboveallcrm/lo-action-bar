@@ -1,0 +1,29 @@
+{
+  ".claude/settings.json": {
+    "mtime": 1794991081.1817822,
+    "seen": 1794991082.4624481,
+    "ast_hash": "3a43360c08b31eec2d19c6164f0d1f6f",
+    "semantic_hash": "3a43360c08b31eec2d19c6164f0d1f6f",
+    "ast_empty": true
+  },
+  ".codex/hooks.json": {
+    "mtime": 1794991081.1887374,
+    "seen": 1794991082.462451,
+    "ast_hash": "05935c0919496bb0c417d1d59d36442d",
+    "semantic_hash": "05935c0919496bb0c417d1d59d36442d",
+    "ast_empty": true
+  },
+  ".gemini/settings.json": {
+    "mtime": 1794991081.1898642,
+    "seen": 1794991082.462453,
+    "ast_hash": "43a70c89f1ad7d89dc0e6ce1c3036ade",
+    "semantic_hash": "43a70c89f1ad7d89dc0e6ce1c3036ade",
+    "ast_empty": true
+  },
+  "tests/index.test.mjs": {
+    "mtime": 1794991081.192254,
+    "seen": 1794991082.462454,
+    "ast_hash": "7f0f8a3fbc78708d1867d032af316048",
+    "semantic_hash": "7f0f8a3fbc78708d1867d032af316048"
+  }
+}
